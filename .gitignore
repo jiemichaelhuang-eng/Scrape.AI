@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual envs
+venv/
+.venv/
+
+# Local secrets
+.env
+
+# SQLite runtime files
+*.db
+*.db-shm
+*.db-wal
+
+# macOS
+.DS_Store
